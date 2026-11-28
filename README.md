@@ -2,11 +2,15 @@
 
 ### Software Engineer | Full-Stack Developer | React.js | Node.js | Flask
 
+> B.Tech ECE @ IIIT Kota · Full-Stack & Backend · 887 LeetCode problems solved
+
+📍 **Available for SDE internships Jan–Jun 2027 · Full-time from May 2027**
+
 I’m a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications.
 
 * 🎓 B.Tech in Electronics & Communication Engineering @ IIIT Kota
 * 💻 2 Software Engineering internships in frontend and backend development
-* 🧩 730+ DSA problems solved
+* 🧩 887 DSA problems solved (425 Medium · 125 Hard)
 * 🚀 Interested in Software Engineering, Full-Stack & Backend Development
 * 🌱 Currently focused on building production-ready applications
 
@@ -15,7 +19,7 @@ I’m a B.Tech student at IIIT Kota with hands-on experience building full-stack
 ## 🛠️ Tech Stack
 
 **Languages:**
-C++ • Python • JavaScript • TypeScript • SQL
+C • C++ • Python • Java • JavaScript • TypeScript • SQL
 
 **Frontend:**
 React.js • Next.js • Redux Toolkit • Redux Saga • HTML5 • CSS3 • Tailwind CSS
@@ -120,14 +124,16 @@ AI-powered attendance management system combining facial recognition with studen
 
 ## 🧠 Problem Solving
 
-* 730+ DSA problems solved
-* 79 Hard problems solved
-* 250+ day coding streak
+* 887 DSA problems solved (337 Easy · 425 Medium · 125 Hard)
+* 125 Hard problems solved
 * Regular problem solving and interview preparation
 
 ### Coding Profile
 
 * [LeetCode](https://leetcode.com/u/shrutiyadav7533gmaicom/)
+* [Codeforces](https://codeforces.com/profile/Shzuty)
+* [CodeChef](https://www.codechef.com/users/yadavshruti)
+* [HackerRank](https://www.hackerrank.com/profile/yadavshruti)
 
 ---
 
