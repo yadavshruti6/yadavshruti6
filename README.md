@@ -4,9 +4,9 @@
 
 > B.Tech ECE @ IIIT Kota (Class of 2027) · Full-Stack & Backend · 887 LeetCode problems solved
 
-📍 **Available immediately for full-time roles** · Open to SDE internships Jan–Jun 2027 (IIIT Kota allows a 6-month internship in the final semester) · Based in Uttar Pradesh, India
+📍 **Available immediately for full-time roles** · Open to SDE internships Jan–Jun 2027 (IIIT Kota allows a 6-month internship in the final semester) · Based in Kota, Rajasthan, India
 
-I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications — across two internships and 10 deployed projects.
+I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications — across two internships and 11 deployed projects.
 
 - 🎓 B.Tech in Electronics & Communication Engineering @ IIIT Kota, CGPA 7.85/10
 - 💻 2 software engineering internships — frontend (React) and backend (Flask)
@@ -22,6 +22,8 @@ I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack a
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -31,20 +33,22 @@ I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack a
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **Languages:** C • C++ • Python • Java • JavaScript • TypeScript • SQL
 
-**Frontend:** React.js • Next.js • Redux Toolkit • Redux Saga • HTML5 • CSS3 • Tailwind CSS
+**Frontend:** React.js • Next.js • Redux Toolkit • Redux Saga • Zustand • Vite • HTML5 • CSS3 • Tailwind CSS
 
 **Backend:** Node.js • Express.js • Flask • REST APIs • API Design • JWT Authentication
 
 **Databases:** MySQL • PostgreSQL • MongoDB
 
-**AI / ML:** scikit-learn (Random Forest, classification, regression) • Multi-Agent Systems • LLM Applications • Face Recognition (InsightFace, facial embeddings) • Computer Vision
+**AI / ML:** scikit-learn (Random Forest, classification, regression) • GenAI / LLM fundamentals • Prompt Engineering • Face Recognition (InsightFace, facial embeddings) • Computer Vision (OpenCV) • NumPy • Pandas
 
-**Tools & Platforms:** Git • GitHub • Postman • Prisma ORM • Docker • Render • Netlify • Vercel
+**Tools & Platforms:** Git • GitHub • Postman • Prisma ORM • Docker • CI/CD fundamentals • Render • Netlify • Vercel
 
 **Core Computer Science:** Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer Networks
 
@@ -157,9 +161,8 @@ AI-powered academic assistant for college students — concept explanations, rev
 
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](https://linkedin.com/in/shruti-yadav-57108a2a3)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shruti-yadav-57108a2a3/)
 - 🌐 [Portfolio](https://my-portfolio-tau-three-12.vercel.app)
-- ✉️ shrutiyadav7861@gmail.com
 
 ---
 
