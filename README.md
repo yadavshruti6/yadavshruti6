@@ -1,43 +1,52 @@
 # Hi, I'm Shruti Yadav 👋
 
-### Software Engineer | Full-Stack Developer | React.js | Node.js | Flask
+### Software Engineer | Full-Stack Developer | React · Node.js · Flask
 
-> B.Tech ECE @ IIIT Kota · Full-Stack & Backend · 887 LeetCode problems solved
+> B.Tech ECE @ IIIT Kota (Class of 2027) · Full-Stack & Backend · 887 LeetCode problems solved
 
-📍 **Available for SDE internships Jan–Jun 2027 · Full-time from May 2027**
+📍 **Available immediately for full-time roles** · Open to SDE internships Jan–Jun 2027 (IIIT Kota allows a 6-month internship in the final semester) · Based in Uttar Pradesh, India
 
-I’m a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications.
+I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications — across two internships and 10 deployed projects.
 
-* 🎓 B.Tech in Electronics & Communication Engineering @ IIIT Kota
-* 💻 2 Software Engineering internships in frontend and backend development
-* 🧩 887 DSA problems solved (425 Medium · 125 Hard)
-* 🚀 Interested in Software Engineering, Full-Stack & Backend Development
-* 🌱 Currently focused on building production-ready applications
+- 🎓 B.Tech in Electronics & Communication Engineering @ IIIT Kota, CGPA 7.85/10
+- 💻 2 software engineering internships — frontend (React) and backend (Flask)
+- 🧩 887 LeetCode problems solved (425 Medium · 125 Hard)
+- 🚀 Interested in Software Engineering, Full-Stack & Backend Development
+- 🌱 Currently focused on building production-ready applications
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:**
-C • C++ • Python • Java • JavaScript • TypeScript • SQL
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Frontend:**
-React.js • Next.js • Redux Toolkit • Redux Saga • HTML5 • CSS3 • Tailwind CSS
+**Languages:** C • C++ • Python • Java • JavaScript • TypeScript • SQL
 
-**Backend:**
-Node.js • Express.js • Flask • REST APIs • API Design • JWT Authentication
+**Frontend:** React.js • Next.js • Redux Toolkit • Redux Saga • HTML5 • CSS3 • Tailwind CSS
 
-**Databases:**
-MySQL • PostgreSQL • MongoDB
+**Backend:** Node.js • Express.js • Flask • REST APIs • API Design • JWT Authentication
 
-**AI / ML:**
-scikit-learn • Multi-Agent Systems • LLM Applications • Face Recognition
+**Databases:** MySQL • PostgreSQL • MongoDB
 
-**Tools & Platforms:**
-Git • GitHub • Postman • Prisma ORM • Docker • Render • Netlify
+**AI / ML:** scikit-learn (Random Forest, classification, regression) • Multi-Agent Systems • LLM Applications • Face Recognition (InsightFace, facial embeddings) • Computer Vision
 
-**Core Computer Science:**
-Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer Networks
+**Tools & Platforms:** Git • GitHub • Postman • Prisma ORM • Docker • Render • Netlify • Vercel
+
+**Core Computer Science:** Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer Networks
 
 ---
 
@@ -45,110 +54,112 @@ Data Structures & Algorithms • OOP • DBMS • Operating Systems • Computer
 
 ### Flask Web Developer Intern — Edusaint
 
-**Oct 2025 – Jan 2026**
+**Oct 2025 – Jan 2026 · Remote**
 
-* Worked on 5+ production API endpoints using Flask and MySQL.
-* Improved API response times by 30% through MySQL indexing and query optimization.
-* Contributed to backend functionality and database-driven application workflows.
+- Worked on 5+ production API endpoints using Flask and MySQL.
+- Improved API response times by 30% through MySQL indexing and query optimization.
+- Contributed to backend functionality and database-driven application workflows.
 
 ### Frontend Developer Intern — TickYourList
 
-**Jun 2025 – Sep 2025**
+**Jun 2025 – Sep 2025 · Remote**
 
-* Developed 10+ React screens using Redux Toolkit and Redux Saga.
-* Integrated APIs and built form-driven workflows.
-* Improved client-side performance through optimized state management and API handling.
+- Developed 10+ React screens using Redux Toolkit and Redux Saga.
+- Integrated APIs and built form-driven workflows.
+- Improved client-side performance through optimized state management and API handling.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌾 AgriSense-AI
+### 📋 Trelloban — Full-Stack Kanban Workspace
 
-AI-powered precision agriculture platform combining Machine Learning, IoT, Flask, React, and MySQL.
+Multi-user Kanban project management app with drag-and-drop tasks, checklists, assignments, comments, and activity tracking — Next.js, TypeScript, Express.js, Prisma, MySQL. API tests 5/5 passing; live with real database data.
 
-**Highlights**
-
-* 10 RandomForest models for agricultural predictions
-* Flask REST APIs for ML prediction services
-* React dashboard for farming insights and analytics
-* MySQL database for application and prediction data
-* JWT authentication and role-based access
-* ESP32 sensor integration for IoT telemetry
-* Weather integration and analytics
-* CSV, Excel, and PDF reporting
-* Docker-based application setup
-* Automated testing for core application workflows
-
-🔗 [View Repository](https://github.com/yadavshruti6/AgriSense-AI)
+🔗 [Live Demo](https://clinquant-starship-7b9d1d.netlify.app) · [API](https://trelloban-api.onrender.com) · [Repository](https://github.com/yadavshruti6/Trelloban-kanban-app)
 
 ---
 
-### 📋 Trelloban
+### 🌾 AgriSense-AI — AI Precision Agriculture Platform
 
-Full-stack Kanban project management application built with Next.js, TypeScript, Express.js, Prisma, and MySQL.
+AI-powered agriculture platform: 10 Random Forest models for crop, yield, disease, and irrigation predictions, Flask REST APIs, React dashboard with IoT telemetry and weather analytics, MySQL. 85/85 unit tests and 20/20 integration tests passing; real-model predictions verified.
 
-**Highlights**
-
-* Drag-and-drop task management
-* Multi-user project collaboration
-* Checklist and task management
-* Activity tracking
-* REST-based backend services
-* Relational database design using Prisma
-* State management with Zustand
-* Responsive modern frontend
-
-🔗 [View Repository](https://github.com/yadavshruti6/Trelloban-kanban-app)
+🔗 [Repository](https://github.com/yadavshruti6/AgriSense-AI)
 
 ---
 
-### 🧑‍💻 Smart Attendance AI
+### 🧑‍💻 Smart Attendance AI — Face-Recognition Attendance System
 
-AI-powered attendance management system combining facial recognition with student and attendance management.
+AI-powered attendance management using InsightFace facial recognition and 512-dimensional face embeddings — student management, JWT authentication, attendance tracking, and CSV exports across 3 services. 61/61 tests passing.
 
-**Highlights**
+🔗 [Repository](https://github.com/yadavshruti6/Smart-Attendance-AI)
 
-* Face recognition-based attendance
-* Student management
-* Authentication and access control
-* Attendance monitoring
-* Analytics dashboard
-* CSV export
-* Facial embedding-based identity verification
-* Frontend, backend, and AI processing integration
+---
 
-🔗 [View Repository](https://github.com/yadavshruti6/Smart-Attendance-AI)
+### 🔍 ReviewPilot — Multi-Agent AI Code Review for GitHub PRs
+
+Four specialist agents (security, correctness, performance, quality) review a pull request, score it 0–100, and explain every fix. Next.js, TypeScript, Prisma. 14/14 tests passing; live with database connected.
+
+🔗 [Live Demo](https://reviewpilot-j8fn.onrender.com) · [Repository](https://github.com/yadavshruti6/reviewpilot)
+
+---
+
+### 💼 NexusHire — Recruitment Operations Platform
+
+Talent acquisition workspace for job management, candidate lifecycle control, assessments, analytics, and CSV-ready reporting. React 19, TypeScript, Vite, Tailwind CSS.
+
+🔗 [Live Demo](https://nexus-hire-tawny.vercel.app) · [Repository](https://github.com/yadavshruti6/NexusHire)
+
+---
+
+### 🎓 Student-IQ — AI Study Assistant
+
+AI-powered academic assistant for college students — concept explanations, revision notes, quizzes, and study planning through natural conversation (Tambo AI SDK). Next.js, TypeScript. Live demo serves; the AI chat itself needs a Tambo API key to run (setup documented in the repo).
+
+🔗 [Live Demo](https://studentiq-agent.vercel.app) · [Repository](https://github.com/yadavshruti6/Student-IQ-AI-Agent)
+
+---
+
+## 🌐 More Live Projects
+
+- [Analytics Dashboard](https://analyticsdashboard-mh7y.onrender.com) — Next.js + Recharts dashboard ([repo](https://github.com/yadavshruti6/AnalyticsDashboard))
+- [My Portfolio](https://my-portfolio-tau-three-12.vercel.app) — Personal portfolio ([repo](https://github.com/yadavshruti6/My_Portfolio))
+- [Launchify](https://remarkable-dragon-732e54.netlify.app) — SaaS landing page ([repo](https://github.com/yadavshruti6/Launchify-landing-page))
+- [Solar System Simulation](https://yadavshruti6.github.io/Solar-system-simulation/) — Interactive 3D simulation ([repo](https://github.com/yadavshruti6/Solar-system-simulation))
+- [REST API Client](https://yadavshruti6.github.io/Real-api-client/) — Fetch-based API client ([repo](https://github.com/yadavshruti6/Real-api-client))
+- [Smart User Registration](https://yadavshruti6.github.io/Smart-user-registration/) — Form validation app ([repo](https://github.com/yadavshruti6/Smart-user-registration))
+- [RSVR Ticket Dashboard](https://yadavshruti6.github.io/rsvr-ticket-dashboard/) — Support ticket dashboard ([repo](https://github.com/yadavshruti6/rsvr-ticket-dashboard))
 
 ---
 
 ## 🧠 Problem Solving
 
-* 887 DSA problems solved (337 Easy · 425 Medium · 125 Hard)
-* 125 Hard problems solved
-* Regular problem solving and interview preparation
+- **887 LeetCode problems solved** (337 Easy · 425 Medium · 125 Hard)
+- Contest rating **1,455** · **Top 60.58%** in contests
+- Regular problem solving and interview preparation
 
-### Coding Profile
+### Coding Profiles
 
-* [LeetCode](https://leetcode.com/u/shrutiyadav7533gmaicom/)
-* [Codeforces](https://codeforces.com/profile/Shzuty)
-* [CodeChef](https://www.codechef.com/users/yadavshruti)
-* [HackerRank](https://www.hackerrank.com/profile/yadavshruti)
+- [LeetCode](https://leetcode.com/u/shrutiyadav7533gmaicom/)
+- [Codeforces](https://codeforces.com/profile/Shzuty)
+- [CodeChef](https://www.codechef.com/users/yadavshruti)
+- [HackerRank](https://www.hackerrank.com/profile/yadavshruti)
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yadavshruti6\&show_icons=true\&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yadavshruti6&show_icons=true&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yadavshruti6\&layout=compact\&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yadavshruti6&layout=compact&hide_border=true)
 
 ---
 
 ## 📫 Connect With Me
 
-* 💼 [LinkedIn](https://linkedin.com/in/shruti-yadav-57108a2a3)
-* 💻 [GitHub](https://github.com/yadavshruti6)
+- 💼 [LinkedIn](https://linkedin.com/in/shruti-yadav-57108a2a3)
+- 🌐 [Portfolio](https://my-portfolio-tau-three-12.vercel.app)
+- ✉️ shrutiyadav7861@gmail.com
 
 ---
 
