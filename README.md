@@ -6,7 +6,7 @@
 
 📍 **Available immediately for full-time roles** · Open to SDE internships Jan–Jun 2027 (IIIT Kota allows a 6-month internship in the final semester) · Based in Kota, Rajasthan, India
 
-I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications — across two internships and 11 deployed projects.
+I'm a B.Tech student at IIIT Kota with hands-on experience building full-stack applications, backend APIs, database-driven systems, and AI-powered applications — across two internships and 12 deployed projects.
 
 - 🎓 B.Tech in Electronics & Communication Engineering @ IIIT Kota, CGPA 7.85/10
 - 💻 2 software engineering internships — frontend (React) and backend (Flask)
